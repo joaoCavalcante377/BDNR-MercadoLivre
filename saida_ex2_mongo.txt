@@ -1,0 +1,53 @@
+#### a. INSERT ####
+[usuario] inserido com _id 6b175e48080ffc6b98623d4b
+[usuario] inserido com _id 6b175e48080ffc6b98623d4c
+[usuario] inserido com _id 6b175e48080ffc6b98623d4d
+[Vendedor] inserido com _id 6b175e48080ffc6b98623d4e
+[Vendedor] inserido com _id 6b175e48080ffc6b98623d4f
+[produto] inserido com _id 6b175e49080ffc6b98623d50
+[produto] inserido com _id 6b175e49080ffc6b98623d51
+[produto] inserido com _id 6b175e49080ffc6b98623d52
+[compra] inserido com _id 6b175e49080ffc6b98623d53
+[compra] inserido com _id 6b175e49080ffc6b98623d54
+
+#### b. UPDATE ####
+[usuario] 1 documento atualizado: {'idUsuario': 'usr_111222333'} -> {'email': 'carlos.souza@email.com'}
+[Vendedor] 1 documento atualizado: {'idVendedor': 'vend_555444333'} -> {'reputacao.vendasConcluidas': 3541}
+[produto] 1 documento atualizado: {'idProduto': 'prod_12345'} -> {'preco': 2399, 'estoque': 14}
+[compra] 1 documento atualizado: {'idCompra': 'comp_0001'} -> {'status': 'Entregue'}
+
+#### c. SEARCH ####
+[usuario] busca {'idUsuario': 'usr_111222333'}:
+    {'idUsuario': 'usr_111222333', 'nome': 'Carlos Silva', 'email': 'carlos.souza@email.com', 'cpf': '111.222.333-44', 'senha': '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92', 'enderecos': [{'cep': '01000-000', 'rua': 'Av. Paulista', 'numero': '1000', 'principal': True}], 'favoritos': [{'idProduto': 'prod_67890', 'nomeProduto': 'Galaxy S21', 'preco': 1800}]}
+[Vendedor] busca {'nomeLoja': 'TecSus'}:
+    {'idUsuario': 'usr_999888777', 'nomeLoja': 'TecSus', 'cnpj': '12.345.678/0001-99', 'reputacao': {'vendasConcluidas': 3540, 'notaGeral': 4.8}}
+    {'idVendedor': 'vend_555444333', 'idUsuario': 'usr_999888777', 'nomeLoja': 'TecSus', 'cnpj': '12.345.678/0001-99', 'reputacao': {'vendasConcluidas': 3541, 'notaGeral': 4.8}}
+[produto] busca {'categoria': 'Celulares e Smartphones'}:
+    {'idVendedor': 'vend_555444333', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.', 'preco': 2500, 'estoque': 15, 'categoria': 'Celulares e Smartphones', 'condicao': 'Novo'}
+    {'idProduto': 'prod_12345', 'idVendedor': 'vend_555444333', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.', 'preco': 2399, 'estoque': 14, 'categoria': 'Celulares e Smartphones', 'condicao': 'Novo'}
+    {'idProduto': 'prod_67890', 'idVendedor': 'vend_555444333', 'titulo': 'Galaxy S21', 'descricao': 'Seminovo, com nota fiscal.', 'preco': 1800, 'estoque': 4, 'categoria': 'Celulares e Smartphones', 'condicao': 'Usado'}
+[compra] busca {'idComprador': 'usr_111222333'}:
+    {'idCompra': 'comp_0001', 'idComprador': 'usr_111222333', 'idVendedor': 'vend_555444333', 'dataCompra': '26/08/2026', 'status': 'Entregue', 'valorTotal': 2530, 'frete': 30, 'enderecoEntrega': {'cep': '01000-000', 'rua': 'Av. Paulista', 'numero': '1000'}, 'itens': [{'idProduto': 'prod_12345', 'titulo': 'Iphone 12 goat', 'quantidade': 1, 'precoUnitarioPagamento': 2500}]}
+
+#### d. DELETE ####
+[compra] 1 documento deletado: {'idCompra': 'comp_0002'}
+[produto] 1 documento deletado: {'idProduto': 'prod_00001'}
+[Vendedor] 1 documento deletado: {'idVendedor': 'vend_000000001'}
+[usuario] 1 documento deletado: {'idUsuario': 'usr_000000001'}
+
+#### Estado final ####
+[usuario] busca todos:
+    {'nome': 'Carlos Silva', 'email': 'carlos.silva@email.com', 'cpf': '111.222.333-44', 'enderecos': [{'cep': '01000-000', 'rua': 'Av. Paulista', 'numero': '1000'}], 'favoritos': [{'_idProduto': 'prod_12345'}, {'_idProduto': 'prod_67890'}]}
+    {'nome': 'joao', 'email': 'joao@gmail.com', 'cpf': '54721477864', 'endereco': {'rua': '21 de abril', 'numero': '777', 'cep': '12215290'}, 'favoritos': []}
+    {'idUsuario': 'usr_111222333', 'nome': 'Carlos Silva', 'email': 'carlos.souza@email.com', 'cpf': '111.222.333-44', 'senha': '8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92', 'enderecos': [{'cep': '01000-000', 'rua': 'Av. Paulista', 'numero': '1000', 'principal': True}], 'favoritos': [{'idProduto': 'prod_67890', 'nomeProduto': 'Galaxy S21', 'preco': 1800}]}
+    {'idUsuario': 'usr_999888777', 'nome': 'Ana Souza', 'email': 'ana.souza@email.com', 'cpf': '999.888.777-66', 'senha': 'bef57ec7f53a6d40beb640a780a639c83bc29ac8a9816f1fc6c5c6dcd93c4721', 'enderecos': [{'cep': '12230-000', 'rua': 'Rua das Flores', 'numero': '50', 'principal': True}], 'favoritos': []}
+[Vendedor] busca todos:
+    {'idUsuario': 'usr_999888777', 'nomeLoja': 'TecSus', 'cnpj': '12.345.678/0001-99', 'reputacao': {'vendasConcluidas': 3540, 'notaGeral': 4.8}}
+    {'idVendedor': 'vend_555444333', 'idUsuario': 'usr_999888777', 'nomeLoja': 'TecSus', 'cnpj': '12.345.678/0001-99', 'reputacao': {'vendasConcluidas': 3541, 'notaGeral': 4.8}}
+[produto] busca todos:
+    {'idVendedor': 'vend_555444333', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.', 'preco': 2500, 'estoque': 15, 'categoria': 'Celulares e Smartphones', 'condicao': 'Novo'}
+    {'idProduto': 'prod_12345', 'idVendedor': 'vend_555444333', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.', 'preco': 2399, 'estoque': 14, 'categoria': 'Celulares e Smartphones', 'condicao': 'Novo'}
+    {'idProduto': 'prod_67890', 'idVendedor': 'vend_555444333', 'titulo': 'Galaxy S21', 'descricao': 'Seminovo, com nota fiscal.', 'preco': 1800, 'estoque': 4, 'categoria': 'Celulares e Smartphones', 'condicao': 'Usado'}
+[compra] busca todos:
+    {'idVendedor': 'vend_555444333', 'dataCompra': '26/08/2026', 'status': 'Em trânsito', 'valorTotal': 2530, 'frete': 30, 'enderecoEntrega': {'cep': '01000-000', 'rua': 'Av. Paulista', 'numero': '1000'}, 'itens': [{'idProduto': 'prod_12345', 'titulo': 'Iphone 12 goat', 'quantidade': 1, 'precoUnitarioPagamento': 2500}], 'idUsuario': 'usr_999888777'}
+    {'idCompra': 'comp_0001', 'idComprador': 'usr_111222333', 'idVendedor': 'vend_555444333', 'dataCompra': '26/08/2026', 'status': 'Entregue', 'valorTotal': 2530, 'frete': 30, 'enderecoEntrega': {'cep': '01000-000', 'rua': 'Av. Paulista', 'numero': '1000'}, 'itens': [{'idProduto': 'prod_12345', 'titulo': 'Iphone 12 goat', 'quantidade': 1, 'precoUnitarioPagamento': 2500}]}

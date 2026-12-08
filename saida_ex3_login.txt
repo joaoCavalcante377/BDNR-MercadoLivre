@@ -1,0 +1,98 @@
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 2
+Sessão expirada ou inexistente. Faça login novamente.
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 1
+E-mail: carlos.silva@email.com
+Senha: errada
+E-mail ou senha inválidos
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 1
+E-mail: carlos.souza@email.com
+Senha: 123456
+Bem-vindo, Carlos Silva! Sua sessão expira em 30s
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 4
+Sessão expira em 30s
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 2
+   {'titulo': 'Iphone 12 goat', 'preco': 2500, 'estoque': 15}
+   {'titulo': 'Iphone 12 goat', 'preco': 2299, 'estoque': 14}
+   {'titulo': 'Galaxy S21', 'preco': 1800, 'estoque': 3}
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 3
+   {'idCompra': 'comp_0001', 'status': 'Entregue', 'valorTotal': 2530}
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+
+... aguardando 31s sem fazer nada ...
+
+Digite a opção desejada? (S para sair) 4
+Sessão expirada ou inexistente. Faça login novamente.
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 1
+E-mail: ana.souza@email.com
+Senha: abcdef
+Bem-vindo, Ana Souza! Sua sessão expira em 30s
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 5
+Logout feito
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) 2
+Sessão expirada ou inexistente. Faça login novamente.
+
+1-Login
+2-Ver produtos
+3-Minhas compras
+4-Tempo restante da sessão
+5-Logout
+Digite a opção desejada? (S para sair) S
+Tchau Prof...

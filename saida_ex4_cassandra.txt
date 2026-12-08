@@ -1,0 +1,33 @@
+
+#### CREATE TABLE ####
+Tabelas criadas
+
+#### a. INSERT ####
+Usuário inserido: Carlos Silva
+Vendedor inserido: TecSus
+Produto inserido: Iphone 12 goat
+Produto inserido: Galaxy S21
+Compra inserida: comp_0001
+Compra inserida: comp_0002
+
+#### b. UPDATE em Usuário ####
+Antes:
+111.222.333-44 | Carlos Silva | carlos.silva@email.com | [{'cep': '01000-000', 'numero': '1000', 'principal': 'true', 'rua': 'Av. Paulista'}]
+Usuário atualizado: 111.222.333-44
+Depois:
+111.222.333-44 | Carlos Silva Souza | carlos.souza@email.com | [{'cep': '01000-000', 'numero': '1000', 'principal': 'true', 'rua': 'Av. Paulista'}]
+
+#### c. SEARCH em Produto ####
+Todos da categoria 'Celulares e Smartphones':
+prod_12345 | Iphone 12 goat | R$ 2500 | estoque: 15 | Novo
+prod_67890 | Galaxy S21 | R$ 1800 | estoque: 4 | Usado
+Só o prod_12345:
+prod_12345 | Iphone 12 goat | R$ 2500 | estoque: 15 | Novo
+
+#### d. DELETE em Compra ####
+Antes:
+2026-09-10 00:00:00 | comp_0002 | Cancelada | R$ 1830 | [{'idProduto': 'prod_67890', 'precoUnitario': '1800', 'quantidade': '1', 'titulo': 'Galaxy S21'}]
+2026-08-26 00:00:00 | comp_0001 | Em trânsito | R$ 2530 | [{'idProduto': 'prod_12345', 'precoUnitario': '2500', 'quantidade': '1', 'titulo': 'Iphone 12 goat'}]
+Compra deletada: comp_0002
+Depois:
+2026-08-26 00:00:00 | comp_0001 | Em trânsito | R$ 2530 | [{'idProduto': 'prod_12345', 'precoUnitario': '2500', 'quantidade': '1', 'titulo': 'Iphone 12 goat'}]

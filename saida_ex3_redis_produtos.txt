@@ -1,0 +1,25 @@
+#### Antes ####
+   MongoDB.produto: ['Iphone 12 goat', 'prod_12345', 'prod_67890']
+   Redis: []
+
+#### a) Retirar do MongoDB e colocar no Redis ####
+Retirado do MongoDB e colocado no Redis: produto:prod_12345
+Retirado do MongoDB e colocado no Redis: produto:prod_67890
+   MongoDB.produto: ['Iphone 12 goat']
+   Redis: ['produto:prod_12345', 'produto:prod_67890']
+
+#### b) CRUD no Redis ####
+Read: {'idProduto': 'prod_12345', 'idVendedor': 'vend_555444333', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.', 'preco': 2399, 'estoque': 14, 'categoria': 'Celulares e Smartphones', 'condicao': 'Novo'}
+Read: {'idProduto': 'prod_67890', 'idVendedor': 'vend_555444333', 'titulo': 'Galaxy S21', 'descricao': 'Seminovo, com nota fiscal.', 'preco': 1800, 'estoque': 4, 'categoria': 'Celulares e Smartphones', 'condicao': 'Usado'}
+Atualizado no Redis: produto:prod_12345 preco = 2299
+Atualizado no Redis: produto:prod_67890 estoque = 3
+Read depois do update: {'idProduto': 'prod_12345', 'idVendedor': 'vend_555444333', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.', 'preco': 2299, 'estoque': 14, 'categoria': 'Celulares e Smartphones', 'condicao': 'Novo'}
+Read depois do update: {'idProduto': 'prod_67890', 'idVendedor': 'vend_555444333', 'titulo': 'Galaxy S21', 'descricao': 'Seminovo, com nota fiscal.', 'preco': 1800, 'estoque': 3, 'categoria': 'Celulares e Smartphones', 'condicao': 'Usado'}
+
+#### c) Devolver para o MongoDB (e Delete no Redis) ####
+Devolvido ao MongoDB e apagado do Redis: produto:prod_12345
+Devolvido ao MongoDB e apagado do Redis: produto:prod_67890
+   MongoDB.produto: ['Iphone 12 goat', 'prod_12345', 'prod_67890']
+   Redis: []
+   {'idProduto': 'prod_12345', 'titulo': 'Iphone 12 goat', 'preco': 2299, 'estoque': 14}
+   {'idProduto': 'prod_67890', 'titulo': 'Galaxy S21', 'preco': 1800, 'estoque': 3}

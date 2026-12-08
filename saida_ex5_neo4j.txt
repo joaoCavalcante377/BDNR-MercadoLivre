@@ -1,0 +1,27 @@
+#### a. INSERT ####
+Usuário inserido: Carlos Silva
+Usuário inserido: Ana Souza
+Vendedor inserido: TecSus
+Produto inserido: Iphone 12 goat
+Produto inserido: Galaxy S21
+Favorito inserido: usr_111222333 -> prod_67890
+Compra inserida: comp_0001
+
+#### b. SEARCH ####
+
+-- Usuários
+{'numero': '50', 'idUsuario': 'usr_999888777', 'cpf': '999.888.777-66', 'nome': 'Ana Souza', 'email': 'ana.souza@email.com', 'rua': 'Rua das Flores', 'cep': '12230-000'}
+{'numero': '1000', 'idUsuario': 'usr_111222333', 'cpf': '111.222.333-44', 'nome': 'Carlos Silva', 'email': 'carlos.silva@email.com', 'rua': 'Av. Paulista', 'cep': '01000-000'}
+
+-- Vendedores (com o usuário dono da loja)
+{'idVendedor': 'vend_555444333', 'notaGeral': 4.8, 'nomeLoja': 'TecSus', 'cnpj': '12.345.678/0001-99', 'vendasConcluidas': 3540} | dono: Ana Souza
+
+-- Produtos (com a loja que vende)
+{'preco': 1800.0, 'estoque': 4, 'idProduto': 'prod_67890', 'condicao': 'Usado', 'categoria': 'Celulares e Smartphones', 'titulo': 'Galaxy S21', 'descricao': 'Seminovo, com nota fiscal.'} | loja: TecSus
+{'preco': 2500.0, 'estoque': 15, 'idProduto': 'prod_12345', 'condicao': 'Novo', 'categoria': 'Celulares e Smartphones', 'titulo': 'Iphone 12 goat', 'descricao': 'Aparelho novo, lacrado na caixa sem garantia.'} | loja: TecSus
+
+-- Compras (comprador e itens)
+comp_0001 | Carlos Silva | 2026-08-26 | Em trânsito | R$ 2530.0 | ['Iphone 12 goat x1']
+
+-- Favoritos de Carlos Silva
+Galaxy S21 | R$ 1800.0
